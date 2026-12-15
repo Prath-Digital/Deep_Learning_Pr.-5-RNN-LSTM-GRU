@@ -1,0 +1,15 @@
+# Assessment / reference file
+PR. 5.docx
+
+# Large Kaggle dataset (66 MB) — download instructions in README.md
+IMDB Dataset.csv
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+dl_env/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
